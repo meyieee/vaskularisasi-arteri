@@ -21,9 +21,7 @@ describe('skema materi', () => {
           {
             tipe: 'identifikasi',
             halamanSoal: 17,
-            halamanJawaban: 18,
             gambar: '/a.png',
-            gambarJawaban: '/b.png',
             titik: [{ nomor: 1, x: 2, y: 0, jawaban: 'a' }],
           },
         ],

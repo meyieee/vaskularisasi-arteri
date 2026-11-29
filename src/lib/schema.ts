@@ -40,9 +40,7 @@ const identifikasi = z.object({
   tipe: z.literal('identifikasi'),
   judul: z.string().optional(),
   halamanSoal: halaman,
-  halamanJawaban: halaman,
   gambar: z.string(),
-  gambarJawaban: z.string(),
   titik: z.array(titik).min(1),
 })
 

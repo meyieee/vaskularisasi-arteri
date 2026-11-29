@@ -64,9 +64,7 @@
       "tipe": "identifikasi",
       "judul": "Latihan identifikasi anatomi",
       "halamanSoal": 17,
-      "halamanJawaban": 18,
       "gambar": "/img/h17.png",
-      "gambarJawaban": "/img/h18.png",
       "titik": [
         {
           "nomor": 1,
@@ -225,6 +223,19 @@
           }
         }
       ]
+    },
+    {
+      "tipe": "slide",
+      "halaman": 18,
+      "judul": "Jawaban latihan identifikasi anatomi",
+      "blok": [],
+      "gambar": [
+        {
+          "src": "/img/h18.png"
+        }
+      ],
+      "tataletak": "bawah",
+      "gambarDi": "kanan"
     }
   ]
 }

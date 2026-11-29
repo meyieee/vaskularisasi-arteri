@@ -18,7 +18,6 @@ export function Latihan({ langkah }: { langkah: Identifikasi }) {
   const [pilihKeping, setPilihKeping] = useState<number | null>(null)
   const [pilihNomor, setPilihNomor] = useState<number | null>(null)
   const [hasil, setHasil] = useState<Record<number, boolean>>({})
-  const [lihat, setLihat] = useState(false)
   const [besar, setBesar] = useState(false)
   const [rasio, setRasio] = useState(1.5)
 
@@ -73,21 +72,19 @@ export function Latihan({ langkah }: { langkah: Identifikasi }) {
     setHasil({})
     setPilihKeping(null)
     setPilihNomor(null)
-    setLihat(false)
   }
 
-  const petunjuk = lihat
-    ? 'Menampilkan gambar dengan jawaban lengkap.'
-    : pilihKeping !== null
+  const petunjuk =
+    pilihKeping !== null
       ? `Sekarang ketuk kotak untuk "${namaKeping(pilihKeping)}".`
       : pilihNomor !== null
         ? tempat[pilihNomor] !== undefined
           ? `Nomor ${pilihNomor}: ${namaKeping(tempat[pilihNomor])}. Ketuk kotak lain untuk memindahkan, atau ketuk nama lain.`
           : `Nomor ${pilihNomor} dipilih. Sekarang ketuk sebuah nama.`
         : semuaBenar
-          ? `Hebat! Semua ${jumlah} jawaban benar.`
+          ? `Hebat! Semua ${jumlah} jawaban benar. Lanjut ke slide jawaban.`
           : salah > 0 && !perluCek
-            ? `${benar} benar, ${salah} salah. Perbaiki yang bertanda ✗.`
+            ? `${benar} benar, ${salah} salah. Perbaiki yang bertanda ✗, atau lihat jawaban di slide berikutnya.`
             : terisi === jumlah
               ? 'Semua kotak terisi. Tekan "Cek jawaban".'
               : `Seret nama ke kotak pada gambar. Terisi ${terisi} dari ${jumlah}.`
@@ -104,11 +101,9 @@ export function Latihan({ langkah }: { langkah: Identifikasi }) {
         <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 px-3 py-2 [@media(orientation:landscape)_and_(max-height:560px)]:py-1">
           <h2 className="font-judul text-xl sm:text-2xl">{langkah.judul ?? 'Latihan identifikasi anatomi'}</h2>
           <div className="flex gap-2">
-            {!lihat && (
-              <button type="button" className={`${btnLuar} md:hidden`} aria-pressed={besar} onClick={() => setBesar(!besar)}>
-                {besar ? 'Perkecil' : 'Perbesar gambar'}
-              </button>
-            )}
+            <button type="button" className={`${btnLuar} md:hidden`} aria-pressed={besar} onClick={() => setBesar(!besar)}>
+              {besar ? 'Perkecil' : 'Perbesar gambar'}
+            </button>
             <Tutorial jenis="identifikasi" />
           </div>
         </div>
@@ -122,14 +117,13 @@ export function Latihan({ langkah }: { langkah: Identifikasi }) {
               style={{ width: besar ? 'max(220cqw, 720px)' : `min(100cqw, ${rasio * 100}cqh)` }}
             >
               <img
-                src={lihat ? langkah.gambarJawaban : langkah.gambar}
-                alt={lihat ? 'Gambar dengan jawaban lengkap' : 'Gambar latihan identifikasi anatomi'}
+                src={langkah.gambar}
+                alt="Gambar latihan identifikasi anatomi"
                 className="block w-full select-none"
                 draggable={false}
                 onLoad={(e) => setRasio(e.currentTarget.naturalWidth / e.currentTarget.naturalHeight)}
               />
-              {!lihat &&
-                langkah.titik.map((t) => {
+              {langkah.titik.map((t) => {
                   const k = t.kotak
                   const status = statusNomor(t.nomor)
                   const id = tempat[t.nomor]
@@ -163,8 +157,7 @@ export function Latihan({ langkah }: { langkah: Identifikasi }) {
                     </button>
                   )
                 })}
-              {!lihat &&
-                langkah.titik.flatMap((t) =>
+              {langkah.titik.flatMap((t) =>
                   [{ x: t.x, y: t.y }, ...t.lainnya].map((p, i) => {
                     const status = statusNomor(t.nomor)
                     return (
@@ -199,7 +192,7 @@ export function Latihan({ langkah }: { langkah: Identifikasi }) {
         <p className="text-base leading-snug" role="status">
           {petunjuk}
         </p>
-        {!lihat && (
+        {(
           <div
             data-bank
             role="group"
@@ -229,9 +222,9 @@ export function Latihan({ langkah }: { langkah: Identifikasi }) {
             {bank.length === 0 && <span className="self-center px-2">Semua nama sudah ditempatkan.</span>}
           </div>
         )}
-        {!lihat && bank.length > 2 && <p className="text-base md:hidden [@media(max-height:700px)]:hidden [@media(orientation:landscape)_and_(max-height:560px)]:hidden">Geser daftar ke samping untuk nama lainnya; tarik ke atas untuk menyeret.</p>}
+        {bank.length > 2 && <p className="text-base md:hidden [@media(max-height:700px)]:hidden [@media(orientation:landscape)_and_(max-height:560px)]:hidden">Geser daftar ke samping untuk nama lainnya; tarik ke atas untuk menyeret.</p>}
         <div className="flex flex-wrap gap-2">
-          <button className={btn} disabled={lihat || !perluCek} onClick={cek}>
+          <button className={btn} disabled={!perluCek} onClick={cek}>
             Cek jawaban
           </button>
           {pilihNomor !== null && tempat[pilihNomor] !== undefined && (
@@ -241,9 +234,6 @@ export function Latihan({ langkah }: { langkah: Identifikasi }) {
           )}
           <button className={btnLuar} onClick={ulangi}>
             Ulangi
-          </button>
-          <button className={btnLuar} onClick={() => setLihat(!lihat)}>
-            {lihat ? 'Kembali ke latihan' : 'Lihat jawaban'}
           </button>
         </div>
       </div>

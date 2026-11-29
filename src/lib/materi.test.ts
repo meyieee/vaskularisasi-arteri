@@ -1,4 +1,4 @@
-﻿import { describe, expect, it } from 'vitest'
+import { describe, expect, it } from 'vitest'
 import { existsSync } from 'node:fs'
 import { daftarBagian, urutan } from './materi'
 import type { Langkah } from './schema'
@@ -10,7 +10,7 @@ const halamanLangkah = (l: Langkah): number[] => {
     case 'video':
       return [l.halaman]
     case 'identifikasi':
-      return [l.halamanSoal, l.halamanJawaban]
+      return [l.halamanSoal]
     case 'kuis':
       return Array.from({ length: l.halamanAkhir - l.halamanMulai + 1 }, (_, i) => l.halamanMulai + i)
   }
@@ -35,11 +35,24 @@ describe('konversi materi 60 halaman', () => {
     const slide = datar.filter((l) => l.tipe === 'slide').map((l) => (l.tipe === 'slide' ? l.halaman : 0))
     expect(new Set(slide).size).toBe(slide.length)
   })
+  it('setiap latihan diikuti slide jawabannya', () => {
+    const pasangan = datar.flatMap((l, i) => {
+      if (l.tipe !== 'identifikasi') return []
+      const b = datar[i + 1]
+      return [[l.halamanSoal, b?.tipe === 'slide' ? b.halaman : 0, b?.tipe === 'slide' ? b.gambar[0]?.src : '']]
+    })
+    expect(pasangan).toEqual([
+      [17, 18, '/img/h18.png'],
+      [23, 24, '/img/h24.png'],
+      [27, 28, '/img/h28.png'],
+      [34, 35, '/img/h35.png'],
+    ])
+  })
   it('semua berkas gambar ada', () => {
     const src: string[] = []
     for (const l of datar) {
       if (l.tipe === 'slide') src.push(...l.gambar.map((g) => g.src))
-      if (l.tipe === 'identifikasi') src.push(l.gambar, l.gambarJawaban)
+      if (l.tipe === 'identifikasi') src.push(l.gambar)
       if (l.tipe === 'video' && l.poster) src.push(l.poster)
     }
     const tak = src.filter((s) => !existsSync(new URL(`../../public${s}`, import.meta.url)))

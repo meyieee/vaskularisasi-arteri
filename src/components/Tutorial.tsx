@@ -12,6 +12,7 @@ const isi: Record<JenisTutorial, { judul: string; langkah: [string, string][] }>
       ['👆', 'Bisa juga tanpa menyeret: ketuk nama, lalu ketuk kotaknya.'],
       ['↔️', 'Salah tempat? Seret nama ke kotak lain, atau seret kembali ke daftar.'],
       ['✅', 'Setelah terisi, tekan "Cek jawaban". Yang bertanda ✗ bisa diperbaiki lalu dicek lagi.'],
+      ['➡️', 'Sudah mencoba? Jawaban lengkap ada di slide berikutnya.'],
       ['🔍', 'Di HP, tekan "Perbesar gambar" agar kotak lebih mudah dibaca, lalu geser gambarnya.'],
     ],
   },
