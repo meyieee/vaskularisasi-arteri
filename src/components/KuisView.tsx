@@ -3,6 +3,7 @@ import { bagianUlang, hitungSkor, interpretasi, POIN_PER_SOAL } from '../lib/log
 import { judulBagian } from '../lib/materi'
 import type { Kuis } from '../lib/schema'
 import { Zoom } from './Zoom'
+import { Tutorial } from './Tutorial'
 
 const btn = 'min-h-11 min-w-11 rounded bg-merah px-4 text-white disabled:opacity-50 active:scale-95'
 const btnLuar = 'min-h-11 min-w-11 rounded border-2 border-merah bg-white px-4 text-merah disabled:opacity-50 active:scale-95'
@@ -93,7 +94,7 @@ export function KuisView({ kuis, jawaban, setJawaban, keBagian }: Props) {
   // Papan ketik: a–e memilih, Enter/→ lanjut, ← kembali.
   const tekan = useRef<(e: KeyboardEvent) => void>(() => {})
   tekan.current = (e) => {
-    if (e.metaKey || e.ctrlKey || e.altKey) return
+    if (e.metaKey || e.ctrlKey || e.altKey || document.querySelector('dialog[open]')) return
     const tag = (e.target as HTMLElement).tagName
     if (tag === 'INPUT' || tag === 'SELECT' || tag === 'TEXTAREA') return
     const idx = huruf.indexOf(e.key.toLowerCase())
@@ -117,7 +118,14 @@ export function KuisView({ kuis, jawaban, setJawaban, keBagian }: Props) {
   }, [])
 
   const stepper = (
-    <nav className="mb-3 flex flex-wrap items-center gap-1.5" aria-label="Kemajuan kuis">
+    <>
+    <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
+      <span className="text-base" aria-live="polite">
+        Skor sementara: <strong>{skorSementara}</strong>
+      </span>
+      <Tutorial jenis="kuis" />
+    </div>
+    <nav className="mb-3 flex items-center gap-1.5 overflow-x-auto p-1 sm:flex-wrap sm:overflow-visible" aria-label="Kemajuan kuis">
       {kuis.soal.map((s, k) => {
         const j = jawaban[k]
         const benar = j !== null && j === s.kunci
@@ -130,7 +138,7 @@ export function KuisView({ kuis, jawaban, setJawaban, keBagian }: Props) {
             onClick={() => setI(k)}
             aria-label={`Soal ${s.nomor}${j === null ? ', belum dijawab' : benar ? ', benar' : ', salah'}`}
             aria-current={i === k ? 'step' : undefined}
-            className={`flex h-11 w-11 items-center justify-center rounded-full border-2 text-base font-bold transition-colors ${
+            className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-full border-2 text-base font-bold transition-colors ${
               i === k ? 'ring-4 ring-muda' : ''
             } ${
               j === null
@@ -144,10 +152,8 @@ export function KuisView({ kuis, jawaban, setJawaban, keBagian }: Props) {
           </button>
         )
       })}
-      <span className="ml-2 text-base" aria-live="polite">
-        Skor sementara: <strong>{skorSementara}</strong>
-      </span>
     </nav>
+    </>
   )
 
   if (adaHasil) {

@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react'
 import type { Mencocokkan } from '../lib/schema'
 import { cekMencocokkan, opsiMencocokkan } from '../lib/logika'
+import { Tutorial } from './Tutorial'
 
 const btn = 'min-h-11 min-w-11 rounded bg-merah px-4 text-white disabled:opacity-50'
 const btnLuar = 'min-h-11 min-w-11 rounded border-2 border-merah px-4 text-merah'
@@ -15,7 +16,10 @@ export function Cocokkan({ langkah }: { langkah: Mencocokkan }) {
 
   return (
     <section className="mx-auto w-full max-w-5xl p-4" aria-label={langkah.judul}>
-      <h2 className="mb-2 font-judul text-3xl">{langkah.judul}</h2>
+      <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
+        <h2 className="font-judul text-2xl sm:text-3xl">{langkah.judul}</h2>
+        <Tutorial jenis="mencocokkan" />
+      </div>
       {langkah.petunjuk && <p className="mb-3">{langkah.petunjuk}</p>}
       <div className="space-y-4">
         {langkah.baris.map((b) => (

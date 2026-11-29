@@ -5,6 +5,7 @@ import { Cocokkan } from './components/Cocokkan'
 import { KuisView } from './components/KuisView'
 import { VideoView } from './components/VideoView'
 import { Penghitung } from './components/Penghitung'
+import { AWALAN_TUTORIAL } from './components/Tutorial'
 import { daftarBagian, kuis } from './lib/materi'
 import { muat, reset, simpan, type Progres } from './lib/progres'
 
@@ -64,7 +65,8 @@ export default function App() {
     const el = area.current
     if (!el) return
     const hitung = () => {
-      setLebar(el.clientWidth >= 768)
+      // HP, termasuk posisi mendatar, memakai susunan vertikal agar teks tidak mengecil.
+      setLebar(el.clientWidth >= 768 && el.clientHeight >= 420)
       setSkala(Math.min(el.clientWidth / W, el.clientHeight / H))
     }
     hitung()
@@ -80,6 +82,7 @@ export default function App() {
 
   useEffect(() => {
     const tombol = (e: KeyboardEvent) => {
+      if (document.querySelector('dialog[open]')) return
       const tag = (e.target as HTMLElement).tagName
       if (tag === 'SELECT' || tag === 'INPUT') return
       // Di kuis, panah dipakai untuk pindah soal (ditangani KuisView).
@@ -114,6 +117,11 @@ export default function App() {
 
   const hapusProgres = () => {
     reset()
+    try {
+      for (const j of ['identifikasi', 'mencocokkan', 'kuis']) localStorage.removeItem(AWALAN_TUTORIAL + j)
+    } catch {
+      /* abaikan */
+    }
     window.location.reload()
   }
 
@@ -133,12 +141,40 @@ export default function App() {
     }
   }, [item, langkah, progres.kuis, setJawabanKuis, keBagian])
 
-  const btn = 'min-h-11 min-w-11 rounded bg-merah px-4 text-white disabled:opacity-50'
+  const btn = 'min-h-11 min-w-11 rounded bg-merah px-3 text-white disabled:opacity-50 sm:px-4'
+  const bisaLayarPenuh = typeof document !== 'undefined' && !!document.fullscreenEnabled
+  /** Di layar sempit tombol memakai simbol; nama lengkap tetap dibaca pembaca layar. */
+  const label = (simbol: string, teks: string) => (
+    <>
+      <span aria-hidden className="text-xl leading-none sm:hidden">
+        {simbol}
+      </span>
+      <span className="sr-only sm:not-sr-only">{teks}</span>
+    </>
+  )
+
+  // Geser ke samping untuk pindah slide (HP). Latihan dan kuis tidak ikut agar seretan tidak memindahkan halaman.
+  const sentuh = useRef<{ x: number; y: number } | null>(null)
+  const geser = langkah.tipe === 'slide' || langkah.tipe === 'video'
 
   return (
     <div ref={root} className="relative flex h-dvh w-screen flex-col bg-white">
       <div className="relative min-h-0 flex-1">
-      <div ref={area} className="h-full overflow-auto">
+      <div
+        ref={area}
+        className="h-full overflow-auto"
+        onTouchStart={(e) => {
+          sentuh.current = geser && e.touches.length === 1 ? { x: e.touches[0].clientX, y: e.touches[0].clientY } : null
+        }}
+        onTouchEnd={(e) => {
+          const awal = sentuh.current
+          sentuh.current = null
+          if (!awal || (window.visualViewport?.scale ?? 1) > 1.05) return
+          const dx = e.changedTouches[0].clientX - awal.x
+          const dy = e.changedTouches[0].clientY - awal.y
+          if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.5) ke(pos + (dx < 0 ? 1 : -1))
+        }}
+      >
         {langkah.tipe === 'slide' ? (
           lebar ? (
             <div className="flex h-full items-center justify-center">
@@ -180,23 +216,25 @@ export default function App() {
       )}
       </div>
 
-      <nav className="flex min-h-16 flex-wrap items-center justify-center gap-2 border-t border-muda px-2 py-2" aria-label="Navigasi">
+      <nav className="flex items-center justify-center gap-1.5 border-t border-muda px-2 py-2 sm:flex-wrap sm:gap-2" aria-label="Navigasi">
         <button className={btn} aria-expanded={menu} onClick={() => setMenu(!menu)}>
-          Daftar isi
+          {label('☰', 'Daftar isi')}
         </button>
         <button className={btn} disabled={pos === 0} onClick={() => ke(pos - 1)}>
-          Sebelumnya
+          {label('‹', 'Sebelumnya')}
         </button>
-        <span aria-live="polite" className="px-1">
+        <span aria-live="polite" className="whitespace-nowrap px-1">
           <span className="sr-only">{bagian.judul}: </span>
           {pos + 1} / {total}
         </span>
         <button className={btn} disabled={pos === total - 1} onClick={() => ke(pos + 1)}>
-          Berikutnya
+          {label('›', 'Berikutnya')}
         </button>
-        <button className={btn} onClick={layarPenuh} aria-pressed={penuh}>
-          {penuh ? 'Keluar layar penuh' : 'Layar penuh (F)'}
-        </button>
+        {bisaLayarPenuh && (
+          <button className={btn} onClick={layarPenuh} aria-pressed={penuh}>
+            {label('⛶', penuh ? 'Keluar layar penuh' : 'Layar penuh (F)')}
+          </button>
+        )}
       </nav>
       <Penghitung />
     </div>
