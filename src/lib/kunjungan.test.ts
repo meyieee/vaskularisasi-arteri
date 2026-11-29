@@ -1,7 +1,8 @@
-import { describe, expect, it } from 'vitest'
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import { catatKunjungan } from './kunjungan'
-import { rentangHari, tanggalMakassar } from '../../worker/tanggal'
-import { tangani, type Env } from '../../worker/tangani'
+import { rentangHari, tanggalMakassar } from '../../server/tanggal'
+import { POST } from '../../api/kunjungan'
+import { GET } from '../../api/statistik'
 
 const sesiBaru = () => {
   const m = new Map<string, string>()
@@ -64,28 +65,77 @@ describe('tanggal Asia/Makassar', () => {
   })
 })
 
-describe('worker', () => {
-  const rusak: Env = {
-    DB: {
-      prepare() {
-        throw new Error('batas D1 terlampaui')
-      },
-    },
-    ASSETS: { fetch: async () => new Response('aset') },
+/** Tiruan REST Upstash: hanya perintah yang dipakai penghitung. Bukan Redis sungguhan. */
+function redisTiruan() {
+  const hash = new Map<string, number>()
+  const jalankan = ([perintah, , field, n]: (string | number)[]) => {
+    if (perintah === 'HINCRBY') {
+      hash.set(String(field), (hash.get(String(field)) ?? 0) + Number(n))
+      return { result: hash.get(String(field)) }
+    }
+    if (perintah === 'HVALS') return { result: [...hash.values()].map(String) }
+    if (perintah === 'HGETALL') return { result: [...hash].flatMap(([k, v]) => [k, String(v)]) }
+    return { error: 'ERR perintah tidak dikenal' }
   }
-  const minta = (path: string, method = 'GET') => tangani(new Request(`http://x${path}`, { method }), rusak)
+  const permintaan: { url: string; token: string }[] = []
+  const ambil = async (url: string, init: RequestInit) => {
+    permintaan.push({ url, token: new Headers(init.headers).get('authorization') ?? '' })
+    const isi = JSON.parse(String(init.body))
+    return new Response(JSON.stringify(url.endsWith('/multi-exec') ? isi.map(jalankan) : jalankan(isi)))
+  }
+  return { ambil, hash, permintaan }
+}
 
-  it('D1 gagal menjadi 503, aset tetap dilayani', async () => {
-    const asli = console.error
-    console.error = () => {}
-    expect((await minta('/api/statistik')).status).toBe(503)
-    expect((await minta('/api/kunjungan', 'POST')).status).toBe(503)
-    console.error = asli
-    expect(await (await minta('/')).text()).toBe('aset')
+describe('fungsi Vercel /api', () => {
+  const req = () => new Request('http://x/api')
+  let redis: ReturnType<typeof redisTiruan>
+
+  beforeEach(() => {
+    redis = redisTiruan()
+    vi.stubGlobal('fetch', redis.ambil)
+    vi.stubEnv('KV_REST_API_URL', 'https://contoh.upstash.io/')
+    vi.stubEnv('KV_REST_API_TOKEN', 'rahasia')
   })
-  it('metode dan jalur salah ditolak', async () => {
-    expect((await minta('/api/kunjungan')).status).toBe(405)
-    expect((await minta('/api/statistik', 'POST')).status).toBe(405)
-    expect((await minta('/api/lain')).status).toBe(404)
+  afterEach(() => {
+    vi.unstubAllGlobals()
+    vi.unstubAllEnvs()
+    vi.restoreAllMocks()
+  })
+
+  it('POST menambah tepat 1 dan GET hanya membaca', async () => {
+    expect(await (await POST(req())).json()).toEqual({ total: 1 })
+    await GET(req())
+    const s = await (await GET(req())).json()
+    expect(s.total).toBe(1)
+    expect(s.hariIni).toBe(1)
+    expect(s.harian).toHaveLength(30)
+    expect(redis.permintaan[0]).toEqual({ url: 'https://contoh.upstash.io/multi-exec', token: 'Bearer rahasia' })
+  })
+  it('kunjungan bersamaan terhitung semua', async () => {
+    await Promise.all(Array.from({ length: 100 }, () => POST(req())))
+    expect((await (await GET(req())).json()).total).toBe(100)
+  })
+  it('total mencakup hari di luar 30 hari', async () => {
+    redis.hash.set('2020-01-01', 5)
+    await POST(req())
+    const s = await (await GET(req())).json()
+    expect(s.total).toBe(6)
+    expect(s.hariIni).toBe(1)
+  })
+  it('respons tidak di-cache', async () => {
+    expect((await GET(req())).headers.get('cache-control')).toBe('no-store')
+  })
+  it('tanpa konfigurasi atau Redis gagal menjadi 503', async () => {
+    vi.spyOn(console, 'error').mockImplementation(() => {})
+    vi.stubGlobal('fetch', async () => new Response('x', { status: 401 }))
+    expect((await POST(req())).status).toBe(503)
+    vi.stubGlobal('fetch', async () => new Response(JSON.stringify({ error: 'ERR' })))
+    expect((await POST(req())).status).toBe(503)
+    expect((await GET(req())).status).toBe(503)
+    vi.stubEnv('KV_REST_API_URL', undefined)
+    vi.stubEnv('KV_REST_API_TOKEN', undefined)
+    vi.stubEnv('UPSTASH_REDIS_REST_URL', undefined)
+    vi.stubEnv('UPSTASH_REDIS_REST_TOKEN', undefined)
+    expect((await GET(req())).status).toBe(503)
   })
 })

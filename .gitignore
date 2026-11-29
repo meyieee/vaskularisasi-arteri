@@ -1,6 +1,28 @@
-node_modules
-dist
-.wrangler
+# Dependensi dan hasil build
+node_modules/
+dist/
+coverage/
 *.tsbuildinfo
-materi/sumber.pptx
+*.log
 
+# Pengaturan Vercel dan sisa data lokal Wrangler
+.wrangler/
+.vercel/
+
+# Rahasia: jangan pernah di-commit
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+
+# Berkas sumber materi berukuran besar. Web tidak membutuhkannya
+# (gambar yang dipakai sudah ada di public/img). Simpan cadangannya sendiri.
+*.pdf
+*.pptx
+
+# Berkas sistem operasi dan editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
