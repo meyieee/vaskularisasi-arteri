@@ -1,0 +1,170 @@
+{
+  "id": "vertebrobasilar-cerebellum",
+  "judul": "Vertebrobasilar dan cerebellum",
+  "langkah": [
+    {
+      "tipe": "slide",
+      "halaman": 19,
+      "judul": "Sistem Vertebrobasilar",
+      "blok": [
+        {
+          "jenis": "p",
+          "teks": "Sistem vertebrobasilar berasal dari kedua a. vertebralis, dengan alur sebagai berikut:"
+        },
+        {
+          "jenis": "p",
+          "teks": "**A. subclavia ⟶ A. vertebralis dextra dan sinistra ⟶ A. basilaris ⟶ A. cerebri posterior**"
+        },
+        {
+          "jenis": "p",
+          "teks": "Kedua arteriae vertebrales berjalan melalui foramina transversa vertebrae cervicales, kemudian memasuki cavitas cranii melalui foramen magnum. Kedua arteri ini bergabung membentuk a. basilaris pada permukaan ventral pons. Sistem ini menyuplai truncus encephali, cerebellum, dan lobus occipitalis."
+        },
+        {
+          "jenis": "p",
+          "teks": "Cabang penting dari sistem vertebrobasilar:"
+        },
+        {
+          "jenis": "daftar",
+          "gaya": "titik",
+          "butir": [
+            "A. spinalis anterior dan posterior",
+            "A. cerebelli inferior posterior (PICA)",
+            "A. cerebelli inferior anterior (AICA)",
+            "A. cerebelli superior (SCA)",
+            "Arteriae cerebri posteriores"
+          ]
+        }
+      ],
+      "gambar": []
+    },
+    {
+      "tipe": "slide",
+      "halaman": 20,
+      "judul": "Sistem Vertebrobasilar",
+      "blok": [
+        {
+          "jenis": "p",
+          "teks": "Ilustrasi menunjukkan kedua aa. vertebrales yang naik melalui vertebrae cervicales dan memasuki cavitas cranii. Keduanya bertemu di bagian depan pons membentuk a. basilaris. Dari pembuluh utama ini terlihat percabangan menuju cerebellum, truncus encephali, dan bagian posterior cerebrum."
+        }
+      ],
+      "gambar": [
+        {
+          "src": "/img/s20-1.png"
+        }
+      ],
+      "tataletak": "samping",
+      "gambarDi": "kiri"
+    },
+    {
+      "tipe": "slide",
+      "halaman": 21,
+      "judul": "Vaskularisasi Cerebellum",
+      "blok": [
+        {
+          "jenis": "p",
+          "teks": "Tiga arteri utama yang menyuplai cerebellum:"
+        },
+        {
+          "jenis": "daftar",
+          "gaya": "angka",
+          "butir": [
+            {
+              "teks": "PICA (A. cerebelli inferior posterior)",
+              "anak": [
+                "Berasal dari arteria vertebralis",
+                "Menyuplai bagian inferior dan posterior cerebellum",
+                "Juga menyuplai bagian lateral medulla oblongata"
+              ]
+            },
+            {
+              "teks": "AICA (A. cerebelli inferior anterior)",
+              "anak": [
+                "Berasal dari arteria basilaris",
+                "Menyuplai bagian anterior-inferior cerebellum",
+                "Memberikan cabang ke bagian lateral caudal pons"
+              ]
+            },
+            {
+              "teks": "SCA (A. cerebelli superior)",
+              "anak": [
+                "Berasal dari bagian distal arteria basilaris",
+                "Menyuplai bagian superior cerebellum"
+              ]
+            }
+          ]
+        }
+      ],
+      "gambar": [
+        {
+          "src": "/img/s21-1.png"
+        }
+      ],
+      "tataletak": "samping",
+      "gambarDi": "kanan"
+    },
+    {
+      "tipe": "slide",
+      "halaman": 22,
+      "judul": "Vaskularisasi Cerebellum",
+      "blok": [
+        {
+          "jenis": "p",
+          "teks": "Gambar memperlihatkan distribusi tiga arteri utama pada cerebellum. PICA menyuplai bagian posterior-inferior, AICA bagian anterior-inferior, sedangkan SCA bagian superior. Perbedaan warna pada ilustrasi membantu memperlihatkan batas wilayah suplai masing-masing arteri."
+        }
+      ],
+      "gambar": [
+        {
+          "src": "/img/s22-1.png"
+        }
+      ],
+      "tataletak": "bawah",
+      "gambarDi": "kanan"
+    },
+    {
+      "tipe": "identifikasi",
+      "judul": "Latihan identifikasi anatomi",
+      "halamanSoal": 23,
+      "halamanJawaban": 24,
+      "gambar": "/img/h23.png",
+      "gambarJawaban": "/img/h24.png",
+      "titik": [
+        {
+          "nomor": 1,
+          "x": 0.3637,
+          "y": 0.2829,
+          "jawaban": "A. cerebelli superior (SCA)",
+          "kotak": {
+            "x": 0.5659,
+            "y": 0.0963,
+            "lebar": 0.3803,
+            "tinggi": 0.1185
+          }
+        },
+        {
+          "nomor": 2,
+          "x": 0.3982,
+          "y": 0.5421,
+          "jawaban": "A. cerebelli inferior anterior (AICA)",
+          "kotak": {
+            "x": 0.6517,
+            "y": 0.4,
+            "lebar": 0.3278,
+            "tinggi": 0.1185
+          }
+        },
+        {
+          "nomor": 3,
+          "x": 0.4993,
+          "y": 0.8117,
+          "jawaban": "A. cerebelli inferior posterior (PICA)",
+          "kotak": {
+            "x": 0.6133,
+            "y": 0.7481,
+            "lebar": 0.3431,
+            "tinggi": 0.1148
+          }
+        }
+      ]
+    }
+  ]
+}

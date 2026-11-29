@@ -1,0 +1,264 @@
+{
+  "id": "arteri-cerebri",
+  "judul": "A. carotis interna, ACA, MCA, PCA",
+  "langkah": [
+    {
+      "tipe": "slide",
+      "halaman": 6,
+      "judul": "Sistem A. Carotis Interna",
+      "blok": [
+        {
+          "jenis": "p",
+          "teks": "A. carotis interna (ICA) merupakan cabang dari a. carotis communis. Perjalanannya masuk ke cranium melalui canalis caroticus, melewati sinus cavernosus, menembus dura mater, dan menjadi beberapa cabang arteri:"
+        },
+        {
+          "jenis": "daftar",
+          "gaya": "titik",
+          "butir": [
+            "A. ophthalmica",
+            "A. communicans posterior",
+            "A. choroidea anterior",
+            "A. cerebri anterior (ACA)",
+            "A. cerebri media (MCA)"
+          ]
+        }
+      ],
+      "gambar": [
+        {
+          "src": "/img/s06-1.png"
+        }
+      ],
+      "tataletak": "samping",
+      "gambarDi": "kanan"
+    },
+    {
+      "tipe": "slide",
+      "halaman": 7,
+      "judul": "A. Cerebri Anterior (ACA)",
+      "blok": [
+        {
+          "jenis": "p",
+          "teks": "Wilayah vaskularisasi dari ACA:"
+        },
+        {
+          "jenis": "daftar",
+          "gaya": "titik",
+          "butir": [
+            "Permukaan medial lobus frontalis",
+            "Permukaan medial lobus parietalis",
+            "Area motorik dan sensorik membrum inferius",
+            "Bagian anterior corpus callosum",
+            "Sebagian struktur subkortikal melalui cabang perforator"
+          ]
+        },
+        {
+          "jenis": "p",
+          "teks": "ACA terutama menyuplai permukaan medial hemispherium cerebri. Area representasi motorik dan sensorik membrum inferius terletak pada bagian medial lobus frontalis dan parietalis. Oleh karena itu, pasien dengan stroke akibat oklusi ACA biasanya mengalami kelemahan membrum inferius kontralateral yang lebih dominan dibandingkan membrum superius."
+        }
+      ],
+      "gambar": []
+    },
+    {
+      "tipe": "slide",
+      "halaman": 8,
+      "judul": "A. Cerebri Anterior (ACA)",
+      "blok": [
+        {
+          "jenis": "p",
+          "teks": "Perjalanan arteria cerebri anterior pada permukaan medial hemispherium cerebri. ACA **berjalan ke arah depan **dan** medial,** kemudian mengikuti **bagian atas corpus callosum** serta memberikan cabang ke **permukaan medial lobus frontalis **dan** parietalis.** Wilayah suplai ini mencakup area motorik dan sensorik yang berhubungan dengan membrum inferius."
+        }
+      ],
+      "gambar": [
+        {
+          "src": "/img/s08-1.png"
+        },
+        {
+          "src": "/img/s08-2.png"
+        }
+      ],
+      "tataletak": "samping",
+      "gambarDi": "kiri"
+    },
+    {
+      "tipe": "slide",
+      "halaman": 9,
+      "judul": "A. Cerebri Media (MCA)",
+      "blok": [
+        {
+          "jenis": "p",
+          "teks": "Wilayah vaskularisasi dari MCA:"
+        },
+        {
+          "jenis": "daftar",
+          "gaya": "titik",
+          "butir": [
+            "Sebagian besar permukaan lateral lobus frontalis",
+            "Sebagian besar permukaan lateral lobus parietalis",
+            "Permukaan lateral lobus temporalis",
+            "Area motorik dan sensorik facies serta membrum superius",
+            "Area Broca dan Wernicke pada hemispherium dominan",
+            "Nuclei basales dan capsula interna melalui aa. centrales anterolaterales"
+          ]
+        },
+        {
+          "jenis": "p",
+          "teks": "MCA merupakan salah satu arteri yang paling sering terlibat dalam stroke iskemik. Arteri ini menyuplai sebagian besar permukaan lateral hemispherium cerebri. Karena area motorik dan sensorik facies serta membrum superius berada pada permukaan lateral encephalon, oklusi MCA biasanya menyebabkan defisit pada facies dan membrum superius yang lebih berat dibandingkan membrum inferius."
+        }
+      ],
+      "gambar": []
+    },
+    {
+      "tipe": "slide",
+      "halaman": 10,
+      "judul": "A. Cerebri Media (MCA)",
+      "blok": [
+        {
+          "jenis": "p",
+          "teks": "Ilustrasi memperlihatkan MCA yang berjalan melalui **fissura lateralis cerebri, **kemudian bercabang dan menyebar ke **permukaan lateral encephalon.** Cabangnya membentuk pola pembuluh yang luas pada hemispherium."
+        }
+      ],
+      "gambar": [
+        {
+          "src": "/img/s10-1.png"
+        },
+        {
+          "src": "/img/s10-2.png"
+        }
+      ],
+      "tataletak": "bawah",
+      "gambarDi": "kanan"
+    },
+    {
+      "tipe": "slide",
+      "halaman": 11,
+      "judul": "A. Cerebri Posterior (PCA)",
+      "blok": [
+        {
+          "jenis": "p",
+          "teks": "Wilayah vaskularisasi dari PCA:"
+        },
+        {
+          "jenis": "daftar",
+          "gaya": "titik",
+          "butir": [
+            "Lobus occipitalis",
+            "Permukaan inferomedial lobus temporalis",
+            "Cortex visualis primarius",
+            "Sebagian thalamus",
+            "Sebagian mesencephalon"
+          ]
+        },
+        {
+          "jenis": "p",
+          "teks": "PCA merupakan pembuluh darah utama yang menyuplai lobus occipitalis, terutama cortex visualis primarius. Karena itu, gangguan pada PCA dapat menimbulkan gangguan lapang pandang, khususnya hemianopsia homonim kontralateral."
+        }
+      ],
+      "gambar": []
+    },
+    {
+      "tipe": "slide",
+      "halaman": 12,
+      "judul": "A. Cerebri Posterior (PCA)",
+      "blok": [
+        {
+          "jenis": "p",
+          "teks": "Gambar memperlihatkan PCA yang melingkari bagian belakang mesencephalon sebelum menuju permukaan **posterior encephalon.** Cabang-cabangnya menyebar ke bagian **inferior** dan **medial hemispherium, **terutama menuju** lobus occipitalis.** Wilayah ini berkaitan erat dengan fungsi penglihatan."
+        }
+      ],
+      "gambar": [
+        {
+          "src": "/img/s12-1.png"
+        },
+        {
+          "src": "/img/s12-2.png"
+        }
+      ],
+      "tataletak": "bawah",
+      "gambarDi": "kanan"
+    },
+    {
+      "tipe": "slide",
+      "halaman": 13,
+      "judul": "Perbandingan ACA, MCA, dan PCA",
+      "blok": [
+        {
+          "jenis": "tabel",
+          "kepala": [
+            "Arteri",
+            "Wilayah Utama",
+            "Manifestasi Stroke"
+          ],
+          "baris": [
+            [
+              "ACA",
+              "Medial frontal dan parietal",
+              "Kelemahan tungkai"
+            ],
+            [
+              "MCA",
+              "Lateral frontal, parietal, temporal",
+              "Kelemahan wajah dan lengan"
+            ],
+            [
+              "PCA",
+              "Occipital dan inferomedial temporal",
+              "Gangguan lapang pandang"
+            ]
+          ]
+        }
+      ],
+      "gambar": []
+    },
+    {
+      "tipe": "mencocokkan",
+      "halaman": 13,
+      "judul": "Perbandingan ACA, MCA, dan PCA",
+      "petunjuk": "Pilih wilayah utama dan manifestasi stroke untuk setiap arteri.",
+      "kolom": [
+        "Wilayah Utama",
+        "Manifestasi Stroke"
+      ],
+      "baris": [
+        {
+          "nama": "ACA",
+          "jawaban": [
+            "Medial frontal dan parietal",
+            "Kelemahan tungkai"
+          ]
+        },
+        {
+          "nama": "MCA",
+          "jawaban": [
+            "Lateral frontal, parietal, temporal",
+            "Kelemahan wajah dan lengan"
+          ]
+        },
+        {
+          "nama": "PCA",
+          "jawaban": [
+            "Occipital dan inferomedial temporal",
+            "Gangguan lapang pandang"
+          ]
+        }
+      ]
+    },
+    {
+      "tipe": "slide",
+      "halaman": 14,
+      "judul": "Perbandingan ACA, MCA, dan PCA",
+      "blok": [
+        {
+          "jenis": "p",
+          "teks": "Kedua ilustrasi memperlihatkan pembagian wilayah suplai arteri menggunakan warna berbeda. Tampak bahwa wilayah **ACA lebih dominan pada permukaan medial, MCA pada permukaan lateral, dan PCA pada bagian posterior encephalon.** Perbandingan ini memudahkan identifikasi wilayah vaskularisasi berdasarkan posisi anatominya."
+        }
+      ],
+      "gambar": [
+        {
+          "src": "/img/s14-1.png"
+        }
+      ],
+      "tataletak": "bawah",
+      "gambarDi": "kanan"
+    }
+  ]
+}

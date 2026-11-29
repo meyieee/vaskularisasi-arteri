@@ -1,0 +1,184 @@
+{
+  "id": "medulla-spinalis",
+  "judul": "Medulla spinalis",
+  "langkah": [
+    {
+      "tipe": "slide",
+      "halaman": 30,
+      "judul": "Vaskularisasi Medulla Spinalis",
+      "blok": [
+        {
+          "jenis": "p",
+          "teks": "Berbeda dengan encephalon yang memiliki banyak cabang arteri utama, medulla spinalis memiliki sistem suplai longitudinal. Arteria spinalis anterior menyuplai sekitar dua pertiga bagian anterior, sedangkan dua arteriae spinales posteriores menyuplai bagian posterior. Aa. radiculares berperan sebagai suplai tambahan di sepanjang medulla spinalis."
+        },
+        {
+          "jenis": "p",
+          "teks": "**A. spinalis anterior (ASA)**"
+        },
+        {
+          "jenis": "daftar",
+          "gaya": "titik",
+          "butir": [
+            "Berasal dari kontribusi kedua arteriae vertebrales",
+            "Berjalan sepanjang fissura mediana anterior",
+            "Menyuplai sekitar dua pertiga anterior medulla spinalis",
+            "Menyuplai sebagian besar substantia grisea dan substantia alba anterior"
+          ]
+        },
+        {
+          "jenis": "p",
+          "teks": "**Aa. spinales posteriores (PSA)**"
+        },
+        {
+          "jenis": "daftar",
+          "gaya": "titik",
+          "butir": [
+            "Biasanya berasal dari arteria vertebralis atau PICA",
+            "Berjalan pada bagian posterolateral medulla spinalis",
+            "Menyuplai sepertiga posterior medulla spinalis"
+          ]
+        },
+        {
+          "jenis": "p",
+          "teks": "**A. radicularis**"
+        },
+        {
+          "jenis": "daftar",
+          "gaya": "titik",
+          "butir": [
+            "Berasal dari cabang segmental",
+            "Membantu mempertahankan suplai darah sepanjang medulla spinalis"
+          ]
+        }
+      ],
+      "gambar": []
+    },
+    {
+      "tipe": "slide",
+      "halaman": 31,
+      "judul": "Vaskularisasi Medulla Spinalis",
+      "blok": [
+        {
+          "jenis": "p",
+          "teks": "Gambar menunjukkan pembuluh darah yang berjalan memanjang mengikuti medulla spinalis. A. spinalis anterior berada di bagian depan, sedangkan aa. spinales posteriores berjalan di bagian belakang. Terlihat pula aa. radiculares yang masuk dari sisi lateral untuk membantu mempertahankan suplai darah sepanjang medulla spinalis."
+        }
+      ],
+      "gambar": [
+        {
+          "src": "/img/s31-1.png"
+        },
+        {
+          "src": "/img/s31-2.png"
+        }
+      ],
+      "tataletak": "bawah",
+      "gambarDi": "kanan"
+    },
+    {
+      "tipe": "slide",
+      "halaman": 32,
+      "judul": "A. radicularis magna (Adamkiewicz)",
+      "blok": [
+        {
+          "jenis": "p",
+          "teks": "**A. radicularis magna (Adamkiewicz)** merupakan a. radiculomedullaris anterior **terbesar** yang membantu **menyuplai bagian inferior medulla spinalis** melalui **a. spinalis anterior**."
+        },
+        {
+          "jenis": "p",
+          "teks": "Karakteristik:"
+        },
+        {
+          "jenis": "daftar",
+          "gaya": "titik",
+          "butir": [
+            "Umumnya berasal dari sisi kiri",
+            "Sering berasal pada tingkat T8-L1, tetapi variasi anatominya luas",
+            "Berperan penting dalam perfusi medulla spinalis bagian torakolumbal dan lumbosakral"
+          ]
+        }
+      ],
+      "gambar": [
+        {
+          "src": "/img/s32-1.png"
+        }
+      ],
+      "tataletak": "samping",
+      "gambarDi": "kanan"
+    },
+    {
+      "tipe": "video",
+      "halaman": 33,
+      "sitasi": "AnatomyZone. (2013, December 31). Spinal cord anatomy – blood supply – 3D anatomy tutorial [Video]. YouTube. https://www.youtube.com/watch?v=lEoinU_M-_Q",
+      "youtubeId": "lEoinU_M-_Q",
+      "poster": "/img/s33-1.jpeg",
+      "tautan": "https://www.youtube.com/watch?v=lEoinU_M-_Q"
+    },
+    {
+      "tipe": "identifikasi",
+      "judul": "Latihan identifikasi anatomi",
+      "halamanSoal": 34,
+      "halamanJawaban": 35,
+      "gambar": "/img/h34.png",
+      "gambarJawaban": "/img/h35.png",
+      "titik": [
+        {
+          "nomor": 1,
+          "x": 0.4173,
+          "y": 0.2617,
+          "lainnya": [
+            {
+              "x": 0.5285,
+              "y": 0.2617
+            }
+          ],
+          "jawaban": "Aa. spinales posteriores",
+          "kotak": {
+            "x": 0.3326,
+            "y": 0.0054,
+            "lebar": 0.3071,
+            "tinggi": 0.129
+          }
+        },
+        {
+          "nomor": 2,
+          "x": 0.7185,
+          "y": 0.4671,
+          "lainnya": [],
+          "jawaban": "Aa. radiculares",
+          "kotak": {
+            "x": 0.7231,
+            "y": 0.2581,
+            "lebar": 0.2248,
+            "tinggi": 0.129
+          }
+        },
+        {
+          "nomor": 3,
+          "x": 0.2749,
+          "y": 0.5356,
+          "lainnya": [],
+          "jawaban": "Rami spinales",
+          "kotak": {
+            "x": 0.0301,
+            "y": 0.4839,
+            "lebar": 0.2236,
+            "tinggi": 0.1237
+          }
+        },
+        {
+          "nomor": 4,
+          "x": 0.4753,
+          "y": 0.7316,
+          "lainnya": [],
+          "jawaban": "A. spinalis anterior",
+          "kotak": {
+            "x": 0.343,
+            "y": 0.8226,
+            "lebar": 0.2746,
+            "tinggi": 0.129
+          }
+        }
+      ]
+    }
+  ]
+}

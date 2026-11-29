@@ -1,0 +1,54 @@
+{
+  "id": "pembuka",
+  "judul": "Judul dan sasaran pembelajaran",
+  "langkah": [
+    {
+      "tipe": "slide",
+      "halaman": 1,
+      "judul": "VASKULARISASI AA. SYSTEMA NERVOSUM CENTRALE",
+      "blok": [
+        {
+          "jenis": "p",
+          "teks": "Presented by"
+        },
+        {
+          "jenis": "p",
+          "teks": "**CHRISTINE NEIDY SIWY**"
+        }
+      ],
+      "gambar": [
+        {
+          "src": "/img/s01-1.png"
+        }
+      ],
+      "tataletak": "samping",
+      "gambarDi": "kanan"
+    },
+    {
+      "tipe": "slide",
+      "halaman": 2,
+      "judul": "Sasaran Pembelajaran",
+      "blok": [
+        {
+          "jenis": "daftar",
+          "gaya": "angka",
+          "butir": [
+            "Menjelaskan sumber utama suplai darah arteri ke systema nervosum centrale.",
+            "Mengidentifikasi pembuluh darah utama yang menyuplai encephalon dan medulla spinalis.",
+            "Menjelaskan pembentukan dan komponen Circulus Arteriosus Cerebri.",
+            "Mengidentifikasi wilayah vaskularisasi aa. cerebri anterior, media, dan posterior.",
+            "Menjelaskan vaskularisasi truncus encephali dan cerebellum.",
+            "Menjelaskan vaskularisasi arteri medulla spinalis."
+          ]
+        }
+      ],
+      "gambar": [
+        {
+          "src": "/img/s02-1.png"
+        }
+      ],
+      "tataletak": "samping",
+      "gambarDi": "kanan"
+    }
+  ]
+}

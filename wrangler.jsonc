@@ -1,0 +1,23 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "vaskularisasi-arteri",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    // /statistik dilayani index.html (aplikasi satu halaman)
+    "not_found_handling": "single-page-application",
+    // Hanya /api/* yang menjalankan Worker; aset statis tidak.
+    "run_worker_first": ["/api/*"]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "kunjungan",
+      // Diganti dengan id asli setelah `wrangler d1 create kunjungan` saat deploy (Tahap 6).
+      "database_id": "00000000-0000-0000-0000-000000000000",
+      "migrations_dir": "migrations"
+    }
+  ]
+}

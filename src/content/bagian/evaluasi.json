@@ -1,0 +1,57 @@
+{
+  "id": "evaluasi",
+  "judul": "Evaluasi dan penutup",
+  "langkah": [
+    {
+      "tipe": "slide",
+      "halaman": 58,
+      "judul": "Evaluasi",
+      "blok": [
+        {
+          "jenis": "p",
+          "teks": "**Aspek pemahaman yang dievaluasi:**"
+        },
+        {
+          "jenis": "daftar",
+          "gaya": "titik",
+          "butir": [
+            "Memahami sistem sirkulasi arteri anterior dan posterior encephalon.",
+            "Mengidentifikasi arteri utama dan wilayah vaskularisasinya.",
+            "Memahami suplai darah cerebellum, truncus encephali, dan medulla spinalis.",
+            "Mengenali struktur anatomi berdasarkan terminologi."
+          ]
+        }
+      ],
+      "gambar": []
+    },
+    {
+      "tipe": "slide",
+      "halaman": 59,
+      "judul": "Evaluasi",
+      "blok": [
+        {
+          "jenis": "p",
+          "teks": "**Interpretasi hasil kuis : **"
+        },
+        {
+          "jenis": "daftar",
+          "gaya": "titik",
+          "butir": [
+            "90–100%: Mempertahankan pemahaman dan memperdalam materi.",
+            "80–89%: Mengulang bagian materi yang masih kurang dikuasai.",
+            "70–79%: Memperkuat pemahaman terminologi dan wilayah vaskularisasi.",
+            "Di bawah 70%: Mempelajari kembali materi dan mengulang latihan identifikasi anatomi."
+          ]
+        }
+      ],
+      "gambar": []
+    },
+    {
+      "tipe": "slide",
+      "halaman": 60,
+      "judul": "TERIMA KASIH",
+      "blok": [],
+      "gambar": []
+    }
+  ]
+}

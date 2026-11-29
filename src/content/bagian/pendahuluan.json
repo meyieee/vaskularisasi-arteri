@@ -1,0 +1,43 @@
+{
+  "id": "pendahuluan",
+  "judul": "Pendahuluan",
+  "langkah": [
+    {
+      "tipe": "slide",
+      "halaman": 3,
+      "judul": "PENDAHULUAN",
+      "blok": [
+        {
+          "jenis": "p",
+          "teks": "Systema nervosum centrale (SNC) terdiri atas:"
+        },
+        {
+          "jenis": "daftar",
+          "gaya": "titik",
+          "butir": [
+            "Encephalon,",
+            "Medulla spinalis."
+          ]
+        },
+        {
+          "jenis": "p",
+          "teks": "SNC membutuhkan **suplai darah yang kontinu** untuk **mempertahankan fungsi neuron** karena **jaringan saraf memiliki kebutuhan metabolisme oksidatif yang tinggi** dan **cadangan energi yang terbatas**."
+        },
+        {
+          "jenis": "p",
+          "teks": "Berbeda dengan beberapa jaringan tubuh lainnya, jaringan saraf sangat sensitif terhadap gangguan perfusi. Neuron membutuhkan oksigen dan glukosa secara terus-menerus. Oleh karena itu, gangguan aliran darah dalam waktu singkat dapat menimbulkan kerusakan neurologis. Pemahaman mengenai distribusi pembuluh darah arteri sangat penting untuk memahami lokasi dan manifestasi klinis stroke."
+        }
+      ],
+      "gambar": [
+        {
+          "src": "/img/s03-1.png"
+        },
+        {
+          "src": "/img/s03-2.png"
+        }
+      ],
+      "tataletak": "samping",
+      "gambarDi": "kanan"
+    }
+  ]
+}

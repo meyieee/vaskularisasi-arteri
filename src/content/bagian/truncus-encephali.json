@@ -1,0 +1,168 @@
+{
+  "id": "truncus-encephali",
+  "judul": "Truncus encephali",
+  "langkah": [
+    {
+      "tipe": "slide",
+      "halaman": 25,
+      "judul": "Vaskularisasi Truncus Encephali",
+      "blok": [
+        {
+          "jenis": "p",
+          "teks": "Truncus encephali terdiri atas: **Mesencephalon**, **Pons**, dan **Medulla Oblongata**."
+        },
+        {
+          "jenis": "p",
+          "teks": "Truncus encephali memiliki vaskularisasi yang kompleks. Struktur ini mengandung nuclei nervorum cranialium, jalur motorik, jalur sensorik, dan pusat pengaturan fungsi vital. Karena itu, infark truncus encephali dapat menimbulkan manifestasi yang beragam, mulai dari gangguan nervi craniales, kelemahan anggota gerak, gangguan koordinasi, hingga gangguan pernapasan."
+        },
+        {
+          "jenis": "tabel",
+          "kepala": [
+            "Bagian",
+            "Arteri Utama"
+          ],
+          "baris": [
+            [
+              "Mesencephalon",
+              "PCA, SCA, posterior choroidal branches"
+            ],
+            [
+              "Pons",
+              "Arteria basilaris dan cabangnya, AICA, SCA"
+            ],
+            [
+              "Medulla oblongata",
+              "Arteria vertebralis, ASA, PSA, PICA"
+            ]
+          ]
+        }
+      ],
+      "gambar": []
+    },
+    {
+      "tipe": "mencocokkan",
+      "halaman": 25,
+      "judul": "Vaskularisasi Truncus Encephali",
+      "petunjuk": "Pilih arteri utama untuk setiap bagian truncus encephali.",
+      "kolom": [
+        "Arteri Utama"
+      ],
+      "baris": [
+        {
+          "nama": "Mesencephalon",
+          "jawaban": [
+            "PCA, SCA, posterior choroidal branches"
+          ]
+        },
+        {
+          "nama": "Pons",
+          "jawaban": [
+            "Arteria basilaris dan cabangnya, AICA, SCA"
+          ]
+        },
+        {
+          "nama": "Medulla oblongata",
+          "jawaban": [
+            "Arteria vertebralis, ASA, PSA, PICA"
+          ]
+        }
+      ]
+    },
+    {
+      "tipe": "slide",
+      "halaman": 26,
+      "judul": "Vaskularisasi Truncus Encephali",
+      "blok": [
+        {
+          "jenis": "p",
+          "teks": "Ilustrasi menunjukkan hubungan pembuluh darah vertebrobasilar dengan tiga bagian truncus encephali, yaitu mesencephalon, pons, dan medulla oblongata. Cabang arteri tampak menyebar pada permukaan truncus encephali untuk menyuplai jaringan di sekitarnya. Posisi pembuluh ini penting karena truncus encephali memiliki banyak struktur saraf yang mengatur fungsi vital."
+        }
+      ],
+      "gambar": [
+        {
+          "src": "/img/s26-1.png"
+        }
+      ],
+      "tataletak": "samping",
+      "gambarDi": "kiri"
+    },
+    {
+      "tipe": "identifikasi",
+      "judul": "Latihan identifikasi anatomi",
+      "halamanSoal": 27,
+      "halamanJawaban": 28,
+      "gambar": "/img/h27.png",
+      "gambarJawaban": "/img/h28.png",
+      "titik": [
+        {
+          "nomor": 1,
+          "x": 0.3518,
+          "y": 0.2015,
+          "jawaban": "A. cerebri posterior (PCA)",
+          "kotak": {
+            "x": 0.0196,
+            "y": 0.1549,
+            "lebar": 0.3137,
+            "tinggi": 0.1021
+          }
+        },
+        {
+          "nomor": 2,
+          "x": 0.5764,
+          "y": 0.2386,
+          "jawaban": "A. cerebelli superior (SCA)",
+          "kotak": {
+            "x": 0.6637,
+            "y": 0.1585,
+            "lebar": 0.3122,
+            "tinggi": 0.0986
+          }
+        },
+        {
+          "nomor": 3,
+          "x": 0.4679,
+          "y": 0.4877,
+          "jawaban": "A. basilaris",
+          "kotak": {
+            "x": 0.6667,
+            "y": 0.4225,
+            "lebar": 0.3062,
+            "tinggi": 0.0986
+          }
+        },
+        {
+          "nomor": 4,
+          "x": 0.5477,
+          "y": 0.7521,
+          "jawaban": "A. cerebelli inferior anterior (AICA)",
+          "kotak": {
+            "x": 0.6637,
+            "y": 0.6338,
+            "lebar": 0.3167,
+            "tinggi": 0.0986
+          }
+        },
+        {
+          "nomor": 5,
+          "x": 0.5432,
+          "y": 0.9116,
+          "jawaban": "A. vertebralis",
+          "kotak": {
+            "x": 0.6637,
+            "y": 0.8486,
+            "lebar": 0.3167,
+            "tinggi": 0.1021
+          }
+        }
+      ]
+    },
+    {
+      "tipe": "video",
+      "halaman": 29,
+      "sitasi": "Neuroscientifically Challenged. (2018, April 5). 2-Minute Neuroscience: Blood Supply of the Brain [Video]. YouTube. https://www.youtube.com/watch?v=uMMMqkVZAhk",
+      "youtubeId": "uMMMqkVZAhk",
+      "poster": "/img/s29-1.jpeg",
+      "tautan": "https://www.youtube.com/watch?v=uMMMqkVZAhk"
+    }
+  ]
+}

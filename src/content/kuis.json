@@ -1,0 +1,147 @@
+{
+  "judul": "Kuis",
+  "soal": [
+    {
+      "nomor": 1,
+      "pertanyaan": "Sumber utama suplai darah arteri ke cerebrum berasal dari dua sistem vaskularisasi, yaitu...",
+      "opsi": [
+        "A. carotis externa dan a. vertebralis",
+        "A. carotis interna dan sistem vertebrobasilar",
+        "A. basilaris dan a. carotis externa",
+        "A. subclavia dan a. carotis communis"
+      ],
+      "kunci": 1,
+      "ulang": "gambaran-umum",
+      "pembahasan": "Sirkulasi anterior berasal dari a. carotis interna, sedangkan sirkulasi posterior berasal dari sistem vertebrobasilar."
+    },
+    {
+      "nomor": 2,
+      "pertanyaan": "Manakah pernyataan yang benar mengenai Circulus Arteriosus Cerebri?",
+      "opsi": [
+        "A. cerebri media merupakan bagian dari circulus arteriosus cerebri",
+        "A. communicans anterior menghubungkan kedua a. cerebri anterior",
+        "A. basilaris merupakan bagian anterior circulus arteriosus cerebri",
+        "A. ophthalmica menghubungkan sirkulasi anterior posterior"
+      ],
+      "kunci": 1,
+      "ulang": "circulus-arteriosus",
+      "pembahasan": "A. communicans anterior menghubungkan kedua ACA. A. communicans posterior menghubungkan ICA dengan PCA. MCA bukan bagian dari circulus arteriosus cerebri."
+    },
+    {
+      "nomor": 3,
+      "pertanyaan": "Arteri manakah yang merupakan cabang terminal dari a. basilaris?",
+      "opsi": [
+        "A. cerebri anterior",
+        "A. cerebri media",
+        "A. cerebri posterior",
+        "A. communicans anterior",
+        "A. cerebelli inferior posterior"
+      ],
+      "kunci": 2,
+      "ulang": "vertebrobasilar-cerebellum",
+      "pembahasan": "A. basilaris berakhir dengan bercabang menjadi a. cerebri posterior dextra et sinistra. Keduanya menyuplai bagian posterior encephalon, termasuk lobus occipitalis dan bagian inferomedial lobus temporalis."
+    },
+    {
+      "nomor": 4,
+      "pertanyaan": "Arteri manakah yang terutama menyuplai lobus occipitalis?",
+      "opsi": [
+        "A. cerebri anterior (ACA)",
+        "A. cerebri media (MCA)",
+        "A. cerebri posterior (PCA)",
+        "A. communicans anterior",
+        "A. choroidea anterior"
+      ],
+      "kunci": 2,
+      "ulang": "arteri-cerebri",
+      "pembahasan": "A. cerebri posterior merupakan cabang terminal a. basilaris dan terutama menyuplai lobus occipitalis serta bagian inferomedial lobus temporalis."
+    },
+    {
+      "nomor": 5,
+      "pertanyaan": "Manakah arteri yang menyuplai sebagian besar bagian inferior dan posterior cerebellum serta lateral medulla oblongata?",
+      "opsi": [
+        "AICA",
+        "SCA",
+        "PICA",
+        "PCA",
+        "MCA"
+      ],
+      "kunci": 2,
+      "ulang": "vertebrobasilar-cerebellum",
+      "pembahasan": "PICA berasal dari a. vertebralis dan menyuplai bagian posterior-inferior cerebellum serta bagian lateral medulla oblongata."
+    },
+    {
+      "nomor": 6,
+      "pertanyaan": "Arteri manakah yang menghubungkan a. cerebri anterior dextra et sinistra dalam Circulus arteriosus cerebri?",
+      "opsi": [
+        "A. communicans posterior",
+        "A. communicans anterior",
+        "A. cerebri media",
+        "A. cerebri posterior",
+        "A. choroidea anterior"
+      ],
+      "kunci": 1,
+      "ulang": "circulus-arteriosus",
+      "pembahasan": "A. communicans anterior menghubungkan kedua a. cerebri anterior dan merupakan salah satu komponen Circulus arteriosus cerebri. Fungsinya membantu membentuk hubungan antara sirkulasi carotis dextra et sinistra."
+    },
+    {
+      "nomor": 7,
+      "pertanyaan": "Apa nama struktur gambar yang dilingkari warna hijau?",
+      "opsi": [
+        "A. communicans posterior",
+        "A. communicans anterior",
+        "A. cerebri media",
+        "Circulus arteriosus cerebri",
+        "A. choroidea anterior"
+      ],
+      "kunci": 3,
+      "ulang": "circulus-arteriosus",
+      "gambar": "/img/q07.png",
+      "gambarPembahasan": "/img/q07-jawab.png"
+    },
+    {
+      "nomor": 8,
+      "pertanyaan": "Apa nama struktur gambar yang ditunjuk panah berwarna hijau?",
+      "opsi": [
+        "A. communicans posterior",
+        "A. communicans anterior",
+        "A. cerebri media",
+        "Circulus arteriosus cerebri",
+        "A. choroidea anterior"
+      ],
+      "kunci": 2,
+      "ulang": "circulus-arteriosus",
+      "gambar": "/img/q08.png",
+      "gambarPembahasan": "/img/q08-jawab.png"
+    },
+    {
+      "nomor": 9,
+      "pertanyaan": "Berdasarkan struktur yang dilingkari berwarna hijau, apa nama arteri tersebut?",
+      "opsi": [
+        "A. communicans anterior",
+        "A. communicans posterior",
+        "A. cerebri media",
+        "A. cerebri anterior",
+        "A. basilaris"
+      ],
+      "kunci": 1,
+      "ulang": "circulus-arteriosus",
+      "gambar": "/img/q09.png",
+      "gambarPembahasan": "/img/q09-jawab.png"
+    },
+    {
+      "nomor": 10,
+      "pertanyaan": "Berdasarkan struktur yang ditunjuk panah berwarna hijau, apa nama dan bagian mana yang disuplai oleh arteri tersebut?",
+      "opsi": [
+        "PICA, pars superior cerebelli",
+        "AICA, pars media cerebelli",
+        "SCA, pars superior cerebelli",
+        "ACA, pars inferior cerebelli",
+        "PCA, pars superior cerebelli"
+      ],
+      "kunci": 2,
+      "ulang": "vertebrobasilar-cerebellum",
+      "gambar": "/img/q10.png",
+      "gambarPembahasan": "/img/q10-jawab.png"
+    }
+  ]
+}

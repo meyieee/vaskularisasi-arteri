@@ -1,0 +1,28 @@
+{
+  "id": "terminologi",
+  "judul": "Terminologi anatomi",
+  "langkah": [
+    {
+      "tipe": "slide",
+      "halaman": 36,
+      "judul": "TERMINOLOGI ANATOMI",
+      "blok": [],
+      "gambar": [
+        {
+          "src": "/img/s36-1.png",
+          "keterangan": "Circulus Arteriosus Cerebri"
+        },
+        {
+          "src": "/img/s36-2.png",
+          "keterangan": "Vaskularisasi Cerebellum"
+        },
+        {
+          "src": "/img/s36-3.png",
+          "keterangan": "Vaskularisasi Medulla Spinalis"
+        }
+      ],
+      "tataletak": "galeri",
+      "gambarDi": "kanan"
+    }
+  ]
+}

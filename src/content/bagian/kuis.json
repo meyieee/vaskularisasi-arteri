@@ -1,0 +1,18 @@
+{
+  "id": "kuis",
+  "judul": "Kuis",
+  "langkah": [
+    {
+      "tipe": "slide",
+      "halaman": 37,
+      "judul": "KUIS",
+      "blok": [],
+      "gambar": []
+    },
+    {
+      "tipe": "kuis",
+      "halamanMulai": 38,
+      "halamanAkhir": 57
+    }
+  ]
+}

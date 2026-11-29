@@ -1,0 +1,76 @@
+{
+  "id": "gambaran-umum",
+  "judul": "Gambaran umum sistem arteri",
+  "langkah": [
+    {
+      "tipe": "slide",
+      "halaman": 4,
+      "judul": "Gambaran Umum Sistem Arteriae Encephali",
+      "blok": [
+        {
+          "jenis": "p",
+          "teks": "Encephalon mendapatkan suplai darah dari dua sistem arteri utama:"
+        },
+        {
+          "jenis": "p",
+          "teks": "Sistem A. carotis interna (circulatio anterior):"
+        },
+        {
+          "jenis": "daftar",
+          "gaya": "titik",
+          "butir": [
+            "Berasal dari **a. carotis interna**",
+            "Menyuplai sebagian besar bagian anterior dan lateral cerebrum"
+          ]
+        },
+        {
+          "jenis": "p",
+          "teks": "Sistem **vertebrobasilar** (circulatio posterior):"
+        },
+        {
+          "jenis": "daftar",
+          "gaya": "titik",
+          "butir": [
+            "Berasal dari kedua **a. vertebralis**",
+            "Menyuplai truncus encephali, cerebellum, dan bagian posterior cerebrum"
+          ]
+        },
+        {
+          "jenis": "p",
+          "teks": "Kedua sistem tersebut saling berhubungan melalui **Circulus Arteriosus Cerebri**."
+        }
+      ],
+      "gambar": [
+        {
+          "src": "/img/s04-1.png"
+        }
+      ],
+      "tataletak": "samping",
+      "gambarDi": "kanan"
+    },
+    {
+      "tipe": "slide",
+      "halaman": 5,
+      "judul": "Gambaran Umum Sistem Arteriae Encephali",
+      "blok": [
+        {
+          "jenis": "p",
+          "teks": "Gambaran pembuluh darah yang menyuplai encephalon melalui **dua jalur utama**, yaitu **sistem A. carotis interna** dan s**istem vertebrobasilar**. Pada bagian **anterior**, darah menuju encephalon melalui **a. carotis interna** yang menyuplai sebagian besar** bagian depan **dan** lateral cerebrum**. Sementara itu, pada bagian **posterior**, darah berasal dari k**edua aa. vertebrales yang bergabung membentuk a. basilaris**. Sistem ini menyuplai **truncus encephali, cerebellum, **dan** bagian posterior cerebrum**. Kedua sistem tersebut saling terhubung melalui **Circulus arteriosus cerebri,** sehingga terdapat** jalur penghubung antara sirkulasi anterior **dan** posterior.**"
+        }
+      ],
+      "gambar": [
+        {
+          "src": "/img/s05-1.png"
+        },
+        {
+          "src": "/img/s05-2.png"
+        },
+        {
+          "src": "/img/s05-3.png"
+        }
+      ],
+      "tataletak": "bawah",
+      "gambarDi": "kanan"
+    }
+  ]
+}
