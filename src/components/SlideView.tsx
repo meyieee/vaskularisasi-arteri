@@ -50,7 +50,7 @@ function BlokView({ b }: { b: Blok }) {
       <thead>
         <tr>
           {b.kepala.map((h) => (
-            <th key={h} className="border-2 border-merah bg-merah p-2 text-white">
+            <th key={h} className="border-2 border-utama bg-utama p-2 text-white">
               {h}
             </th>
           ))}
@@ -60,7 +60,7 @@ function BlokView({ b }: { b: Blok }) {
         {b.baris.map((r, i) => (
           <tr key={i}>
             {r.map((c, j) => (
-              <td key={j} className={`border-2 border-merah p-2 ${j === 0 ? 'font-bold' : ''}`}>
+              <td key={j} className={`border-2 border-utama p-2 ${j === 0 ? 'font-bold' : ''}`}>
                 {c}
               </td>
             ))}
@@ -121,10 +121,10 @@ export function SlideView({ langkah, alir = false }: { langkah: Slide; alir?: bo
         judulOnly ? 'items-center justify-center text-center' : ''
       }`}
     >
-      <span className={`absolute right-0 top-0 bg-muda [clip-path:polygon(100%_0,0_0,100%_100%)] ${sudut}`} aria-hidden />
-      <span className={`absolute bottom-0 left-0 bg-muda [clip-path:polygon(0_100%,0_0,100%_100%)] ${sudut}`} aria-hidden />
+      <span className={`absolute right-0 top-0 bg-lembut [clip-path:polygon(100%_0,0_0,100%_100%)] ${sudut}`} aria-hidden />
+      <span className={`absolute bottom-0 left-0 bg-lembut [clip-path:polygon(0_100%,0_0,100%_100%)] ${sudut}`} aria-hidden />
       {langkah.judul && (
-        <h2 className={`relative mb-4 font-judul text-merah ${alir ? 'text-3xl' : judulOnly ? 'text-8xl' : 'text-5xl'}`}>{langkah.judul}</h2>
+        <h2 className={`relative mb-4 font-judul text-utama-tua ${alir ? 'text-3xl' : judulOnly ? 'text-8xl' : 'text-5xl'}`}>{langkah.judul}</h2>
       )}
       {judulOnly ? null : samping ? (
         <div className={`relative flex min-h-0 flex-1 gap-8 ${langkah.gambarDi === 'kiri' ? 'flex-row-reverse' : 'flex-row'}`}>

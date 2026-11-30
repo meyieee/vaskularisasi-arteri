@@ -21,7 +21,7 @@ function Grafik({ harian }: { harian: Statistik['harian'] }) {
           <span>{angka(maks)}</span>
           <span>0</span>
         </div>
-        <div className="flex h-48 min-w-0 flex-1 items-end gap-px border-b-2 border-merah" role="group" aria-label="Grafik kunjungan 30 hari terakhir">
+        <div className="flex h-48 min-w-0 flex-1 items-end gap-px border-b-2 border-utama" role="group" aria-label="Grafik kunjungan 30 hari terakhir">
           {harian.map((d, i) => (
             <button
               key={d.tanggal}
@@ -30,10 +30,10 @@ function Grafik({ harian }: { harian: Statistik['harian'] }) {
               onClick={() => setPilih(i)}
               onMouseEnter={() => setPilih(i)}
               onFocus={() => setPilih(i)}
-              className={`flex h-full min-w-0 flex-1 items-end ${i === pilih ? 'bg-muda' : ''}`}
+              className={`flex h-full min-w-0 flex-1 items-end ${i === pilih ? 'bg-lembut' : ''}`}
             >
               <span
-                className="block w-full rounded-t-sm bg-merah"
+                className="block w-full rounded-t-sm bg-utama"
                 style={{ height: d.jumlah ? `max(2px, ${(d.jumlah / maks) * 100}%)` : 0 }}
               />
             </button>
@@ -79,7 +79,7 @@ export function HalamanStatistik() {
                 ['Total', data.total],
                 ['Hari ini', data.hariIni],
               ].map(([label, n]) => (
-                <div key={label} className="rounded border-2 border-merah p-3">
+                <div key={label} className="rounded border-2 border-utama p-3">
                   <dt>{label}</dt>
                   <dd className="font-judul text-4xl">{angka(n as number)}</dd>
                 </div>
@@ -92,15 +92,15 @@ export function HalamanStatistik() {
               <table className="w-full border-collapse text-left">
                 <thead>
                   <tr>
-                    <th className="border-2 border-merah p-2">Tanggal</th>
-                    <th className="border-2 border-merah p-2">Kunjungan</th>
+                    <th className="border-2 border-utama p-2">Tanggal</th>
+                    <th className="border-2 border-utama p-2">Kunjungan</th>
                   </tr>
                 </thead>
                 <tbody>
                   {[...data.harian].reverse().map((d) => (
                     <tr key={d.tanggal}>
-                      <td className="border-2 border-merah p-2">{tgl(d.tanggal)}</td>
-                      <td className="border-2 border-merah p-2">{angka(d.jumlah)}</td>
+                      <td className="border-2 border-utama p-2">{tgl(d.tanggal)}</td>
+                      <td className="border-2 border-utama p-2">{angka(d.jumlah)}</td>
                     </tr>
                   ))}
                 </tbody>
@@ -109,7 +109,7 @@ export function HalamanStatistik() {
           </>
         )}
         <p className="mt-6">
-          <a href="/" className="inline-flex min-h-11 items-center rounded bg-merah px-4 text-white">
+          <a href="/" className="inline-flex min-h-11 items-center rounded bg-utama px-4 text-white">
             Kembali ke materi
           </a>
         </p>

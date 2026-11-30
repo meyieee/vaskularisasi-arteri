@@ -5,8 +5,8 @@ import { acak, lepas, nomorKeping, taruh, type Penempatan } from '../lib/penempa
 import { useSeret, type Tujuan } from '../lib/useSeret'
 import { Tutorial } from './Tutorial'
 
-const btn = 'min-h-11 rounded bg-merah px-3 text-white disabled:opacity-50'
-const btnLuar = 'min-h-11 rounded border-2 border-merah bg-white px-3 text-merah'
+const btn = 'min-h-11 rounded bg-utama px-3 text-white disabled:opacity-50'
+const btnLuar = 'min-h-11 rounded border-2 border-utama bg-white px-3 text-utama'
 
 /** Latihan identifikasi: seret nama ke kotak pada gambar (atau ketuk nama lalu ketuk kotaknya). */
 export function Latihan({ langkah }: { langkah: Identifikasi }) {
@@ -137,9 +137,9 @@ export function Latihan({ langkah }: { langkah: Identifikasi }) {
                       onPointerDown={bisaDiseret ? (e) => mulai(e, id, namaKeping(id)) : undefined}
                       aria-label={`Kotak isian ${t.nomor}${id !== undefined ? `, terisi ${namaKeping(id)}` : ', kosong'}${status === 'benar' ? ', benar' : status === 'salah' ? ', salah' : ''}`}
                       aria-pressed={pilihNomor === t.nomor}
-                      className={`absolute flex select-none items-center overflow-hidden rounded-sm px-[0.4cqw] text-left font-bold leading-tight text-merah ${
-                        status === 'benar' ? 'bg-green-100' : status === 'salah' ? 'bg-gray-300' : id !== undefined ? 'bg-white' : 'bg-merah/10 hover:bg-merah/25'
-                      } ${bisaDiseret ? 'cursor-grab touch-none' : ''} ${disorot(t.nomor) ? 'z-10 !bg-muda outline-[3px] outline-offset-1 outline-merah outline-solid' : ''}`}
+                      className={`absolute flex select-none items-center overflow-hidden rounded-sm px-[0.4cqw] text-left font-bold leading-tight text-utama-tua ${
+                        status === 'benar' ? 'bg-green-100' : status === 'salah' ? 'bg-gray-300' : id !== undefined ? 'bg-white' : 'bg-utama/10 hover:bg-utama/25'
+                      } ${bisaDiseret ? 'cursor-grab touch-none' : ''} ${disorot(t.nomor) ? 'z-10 !bg-lembut outline-[3px] outline-offset-1 outline-utama outline-solid' : ''}`}
                       style={{
                         left: `${(k.x + (t.nomor >= 10 ? 0.3 : 0.2) * k.lebar) * 100}%`,
                         top: `${(k.y + 0.1 * k.tinggi) * 100}%`,
@@ -173,8 +173,8 @@ export function Latihan({ langkah }: { langkah: Identifikasi }) {
                       >
                         <span
                           className={`flex h-[clamp(14px,4.4cqw,24px)] w-[clamp(14px,4.4cqw,24px)] items-center justify-center rounded-full border border-white text-[clamp(9px,2cqw,12px)] font-bold sm:border-2 text-white shadow transition-transform ${
-                            disorot(t.nomor) ? 'scale-150 ring-4 ring-merah' : ''
-                          } ${status === 'benar' ? 'bg-green-800' : status === 'salah' ? 'bg-black' : status === 'isi' ? 'bg-merah' : 'bg-merah/75'}`}
+                            disorot(t.nomor) ? 'scale-150 ring-4 ring-utama' : ''
+                          } ${status === 'benar' ? 'bg-green-800' : status === 'salah' ? 'bg-black' : status === 'isi' ? 'bg-utama' : 'bg-utama/75'}`}
                         >
                           {status === 'benar' ? '✓' : status === 'salah' ? '✗' : t.nomor}
                         </span>
@@ -188,7 +188,7 @@ export function Latihan({ langkah }: { langkah: Identifikasi }) {
       </div>
 
       {/* Panel: petunjuk, daftar nama, dan tombol */}
-      <div className="flex shrink-0 flex-col gap-2 border-t-4 border-merah bg-white px-3 py-2 shadow-[0_-4px_12px_rgba(0,0,0,0.1)] [@media(orientation:landscape)_and_(max-height:560px)]:w-[44%] [@media(orientation:landscape)_and_(max-height:560px)]:min-h-0 [@media(orientation:landscape)_and_(max-height:560px)]:border-l-4 [@media(orientation:landscape)_and_(max-height:560px)]:border-t-0">
+      <div className="flex shrink-0 flex-col gap-2 border-t-4 border-utama bg-white px-3 py-2 shadow-[0_-4px_12px_rgba(0,0,0,0.1)] [@media(orientation:landscape)_and_(max-height:560px)]:w-[44%] [@media(orientation:landscape)_and_(max-height:560px)]:min-h-0 [@media(orientation:landscape)_and_(max-height:560px)]:border-l-4 [@media(orientation:landscape)_and_(max-height:560px)]:border-t-0">
         <p className="text-base leading-snug" role="status">
           {petunjuk}
         </p>
@@ -197,7 +197,7 @@ export function Latihan({ langkah }: { langkah: Identifikasi }) {
             data-bank
             role="group"
             aria-label="Daftar nama"
-            className={`min-h-[52px] rounded-lg border-2 border-dashed p-1 ${seretan?.tujuan === 'bank' ? 'border-merah bg-muda' : 'border-muda'}
+            className={`min-h-[52px] rounded-lg border-2 border-dashed p-1 ${seretan?.tujuan === 'bank' ? 'border-utama bg-lembut' : 'border-lembut'}
               grid auto-cols-max grid-flow-col grid-rows-2 gap-2 overflow-x-auto
               md:flex md:flex-wrap md:overflow-visible
               [@media(orientation:landscape)_and_(max-height:560px)]:flex [@media(orientation:landscape)_and_(max-height:560px)]:min-h-0 [@media(orientation:landscape)_and_(max-height:560px)]:flex-1 [@media(orientation:landscape)_and_(max-height:560px)]:flex-wrap [@media(orientation:landscape)_and_(max-height:560px)]:content-start [@media(orientation:landscape)_and_(max-height:560px)]:overflow-y-auto`}
@@ -209,8 +209,8 @@ export function Latihan({ langkah }: { langkah: Identifikasi }) {
                 onPointerDown={(e) => mulai(e, k.id, k.nama)}
                 onClick={klik(() => ketukKeping(k.id))}
                 aria-pressed={pilihKeping === k.id}
-                className={`min-h-11 cursor-grab touch-pan-x select-none whitespace-nowrap rounded-lg border-2 border-merah px-3 shadow-sm md:touch-none [@media(orientation:landscape)_and_(max-height:560px)]:touch-pan-y ${
-                  pilihKeping === k.id ? 'bg-merah font-bold text-white' : 'bg-white'
+                className={`min-h-11 cursor-grab touch-pan-x select-none whitespace-nowrap rounded-lg border-2 border-utama px-3 shadow-sm md:touch-none [@media(orientation:landscape)_and_(max-height:560px)]:touch-pan-y ${
+                  pilihKeping === k.id ? 'bg-utama font-bold text-white' : 'bg-white'
                 } ${seretan?.id === k.id ? 'opacity-40' : ''}`}
               >
                 <span aria-hidden className="mr-1 opacity-60">
@@ -241,7 +241,7 @@ export function Latihan({ langkah }: { langkah: Identifikasi }) {
       {seretan && (
         <div
           aria-hidden
-          className="pointer-events-none fixed z-50 -translate-x-1/2 -translate-y-[140%] whitespace-nowrap rounded-lg border-2 border-merah bg-merah px-3 py-2 font-bold text-white shadow-xl"
+          className="pointer-events-none fixed z-50 -translate-x-1/2 -translate-y-[140%] whitespace-nowrap rounded-lg border-2 border-utama bg-utama px-3 py-2 font-bold text-white shadow-xl"
           style={{ left: seretan.x, top: seretan.y }}
         >
           {seretan.teks}

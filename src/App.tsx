@@ -141,7 +141,7 @@ export default function App() {
     }
   }, [item, langkah, progres.kuis, setJawabanKuis, keBagian])
 
-  const btn = 'min-h-11 min-w-11 rounded bg-merah px-3 text-white disabled:opacity-50 sm:px-4'
+  const btn = 'min-h-11 min-w-11 rounded bg-utama px-3 text-white disabled:opacity-50 sm:px-4'
   const bisaLayarPenuh = typeof document !== 'undefined' && !!document.fullscreenEnabled
   /** Di layar sempit tombol memakai simbol; nama lengkap tetap dibaca pembaca layar. */
   const label = (simbol: string, teks: string) => (
@@ -158,7 +158,7 @@ export default function App() {
   const geser = langkah.tipe === 'slide' || langkah.tipe === 'video'
 
   return (
-    <div ref={root} className="relative flex h-dvh w-screen flex-col bg-white">
+    <div ref={root} className="relative flex h-dvh w-screen flex-col bg-latar">
       <div className="relative min-h-0 flex-1">
       <div
         ref={area}
@@ -193,12 +193,12 @@ export default function App() {
       </div>
 
       {menu && (
-        <aside className="absolute inset-x-0 bottom-0 z-20 max-h-full overflow-auto border-t-4 border-merah bg-white p-4 shadow-lg" aria-label="Daftar isi">
+        <aside className="absolute inset-x-0 bottom-0 z-20 max-h-full overflow-auto border-t-4 border-utama bg-white p-4 shadow-lg" aria-label="Daftar isi">
           <ul className="space-y-2">
             {daftarBagian.map((b) => (
               <li key={b.id}>
                 <button
-                  className={`min-h-11 w-full rounded border-2 border-merah px-3 text-left ${b.id === bagian.id ? 'bg-muda font-bold' : ''}`}
+                  className={`min-h-11 w-full rounded border-2 border-utama px-3 text-left ${b.id === bagian.id ? 'bg-lembut font-bold' : ''}`}
                   aria-current={b.id === bagian.id}
                   onClick={() => keBagian(b.id)}
                 >
@@ -216,7 +216,7 @@ export default function App() {
       )}
       </div>
 
-      <nav className="flex items-center justify-center gap-1.5 border-t border-muda px-2 py-2 sm:flex-wrap sm:gap-2" aria-label="Navigasi">
+      <nav className="flex items-center justify-center gap-1.5 border-t border-lembut px-2 py-2 sm:flex-wrap sm:gap-2" aria-label="Navigasi">
         <button className={btn} aria-expanded={menu} onClick={() => setMenu(!menu)}>
           {label('☰', 'Daftar isi')}
         </button>

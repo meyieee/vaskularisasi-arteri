@@ -72,7 +72,7 @@ export function Tutorial({ jenis }: { jenis: JenisTutorial }) {
       <button
         type="button"
         onClick={() => setBuka(true)}
-        className="min-h-11 shrink-0 rounded-full border-2 border-merah bg-white px-4 font-bold text-merah"
+        className="min-h-11 shrink-0 rounded-full border-2 border-utama bg-white px-4 font-bold text-utama"
       >
         ? Cara bermain
       </button>
@@ -80,13 +80,13 @@ export function Tutorial({ jenis }: { jenis: JenisTutorial }) {
         ref={dialog}
         onClose={tutup}
         aria-label={judul}
-        className="anim-masuk m-auto max-h-[92dvh] w-[min(92vw,32rem)] overflow-auto rounded-xl border-4 border-merah bg-white p-5 text-merah backdrop:bg-black/60"
+        className="anim-masuk m-auto max-h-[92dvh] w-[min(92vw,32rem)] overflow-auto rounded-xl border-4 border-utama bg-white p-5 text-abu-tua backdrop:bg-gelap/60"
       >
         <h2 className="mb-3 font-judul text-2xl">{judul}</h2>
         {jenis === 'identifikasi' && (
-          <div className="mb-3 flex items-center justify-between rounded-lg bg-muda/50 p-3" aria-hidden>
-            <span className="demo-seret rounded border-2 border-merah bg-white px-3 py-1 font-bold">A. basilaris</span>
-            <span className="rounded border-2 border-dashed border-merah bg-white px-4 py-1">1. ………</span>
+          <div className="mb-3 flex items-center justify-between rounded-lg bg-lembut/50 p-3" aria-hidden>
+            <span className="demo-seret rounded border-2 border-utama bg-white px-3 py-1 font-bold">A. basilaris</span>
+            <span className="rounded border-2 border-dashed border-utama bg-white px-4 py-1">1. ………</span>
           </div>
         )}
         <ol className="space-y-3">
@@ -99,7 +99,7 @@ export function Tutorial({ jenis }: { jenis: JenisTutorial }) {
             </li>
           ))}
         </ol>
-        <button type="button" autoFocus onClick={tutup} className="mt-5 min-h-11 w-full rounded bg-merah px-4 font-bold text-white">
+        <button type="button" autoFocus onClick={tutup} className="mt-5 min-h-11 w-full rounded bg-utama px-4 font-bold text-white">
           Mengerti, mulai
         </button>
       </dialog>

@@ -5,8 +5,8 @@ import type { Kuis } from '../lib/schema'
 import { Zoom } from './Zoom'
 import { Tutorial } from './Tutorial'
 
-const btn = 'min-h-11 min-w-11 rounded bg-merah px-4 text-white disabled:opacity-50 active:scale-95'
-const btnLuar = 'min-h-11 min-w-11 rounded border-2 border-merah bg-white px-4 text-merah disabled:opacity-50 active:scale-95'
+const btn = 'min-h-11 min-w-11 rounded bg-utama px-4 text-white disabled:opacity-50 active:scale-95'
+const btnLuar = 'min-h-11 min-w-11 rounded border-2 border-utama bg-white px-4 text-utama disabled:opacity-50 active:scale-95'
 const huruf = 'abcde'
 
 interface Props {
@@ -45,13 +45,13 @@ function Cincin({ skor, maks }: { skor: number; maks: number }) {
   return (
     <div className="relative mx-auto h-40 w-40" role="img" aria-label={`Skor ${skor} dari ${maks}`}>
       <svg viewBox="0 0 128 128" className="h-full w-full -rotate-90">
-        <circle cx="64" cy="64" r={r} fill="none" stroke="#ffd3cc" strokeWidth="12" />
+        <circle cx="64" cy="64" r={r} fill="none" stroke="var(--color-lembut)" strokeWidth="12" />
         <circle
           cx="64"
           cy="64"
           r={r}
           fill="none"
-          stroke="#8d1c1c"
+          stroke="var(--color-utama)"
           strokeWidth="12"
           strokeLinecap="round"
           strokeDasharray={k}
@@ -139,10 +139,10 @@ export function KuisView({ kuis, jawaban, setJawaban, keBagian }: Props) {
             aria-label={`Soal ${s.nomor}${j === null ? ', belum dijawab' : benar ? ', benar' : ', salah'}`}
             aria-current={i === k ? 'step' : undefined}
             className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-full border-2 text-base font-bold transition-colors ${
-              i === k ? 'ring-4 ring-muda' : ''
+              i === k ? 'ring-4 ring-lembut' : ''
             } ${
               j === null
-                ? 'border-merah bg-white text-merah disabled:border-gray-300 disabled:text-gray-400'
+                ? 'border-utama bg-white text-utama disabled:border-gray-300 disabled:text-gray-400'
                 : benar
                   ? 'border-green-800 bg-green-800 text-white'
                   : 'border-black bg-black text-white'
@@ -179,7 +179,7 @@ export function KuisView({ kuis, jawaban, setJawaban, keBagian }: Props) {
                 <button
                   type="button"
                   onClick={() => setI(k)}
-                  className="flex min-h-11 w-full items-start gap-2 rounded border-2 border-merah bg-white px-3 py-2 text-left"
+                  className="flex min-h-11 w-full items-start gap-2 rounded border-2 border-utama bg-white px-3 py-2 text-left"
                 >
                   <span className={`mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full text-base font-bold text-white ${benar ? 'bg-green-800' : 'bg-black'}`}>
                     {benar ? '✓' : '✗'}
@@ -248,8 +248,8 @@ export function KuisView({ kuis, jawaban, setJawaban, keBagian }: Props) {
   return (
     <section className="mx-auto w-full max-w-4xl p-4" aria-label={`Soal ${s.nomor}`}>
       {stepper}
-      <div className="mb-2 h-2 w-full overflow-hidden rounded bg-muda" aria-hidden>
-        <div className="h-full bg-merah transition-all duration-500" style={{ width: `${(terjawab / kuis.soal.length) * 100}%` }} />
+      <div className="mb-2 h-2 w-full overflow-hidden rounded bg-lembut" aria-hidden>
+        <div className="h-full bg-utama transition-all duration-500" style={{ width: `${(terjawab / kuis.soal.length) * 100}%` }} />
       </div>
       <p className="font-judul text-3xl">
         Soal {String(s.nomor).padStart(2, '0')} <span className="text-lg">dari {kuis.soal.length}</span>
@@ -272,7 +272,7 @@ export function KuisView({ kuis, jawaban, setJawaban, keBagian }: Props) {
                     aria-pressed={dipilih === k}
                     aria-keyshortcuts={huruf[k]}
                     className={`flex min-h-11 w-full items-start gap-3 rounded border-2 px-3 py-2 text-left transition-all ${
-                      terkunci ? '' : 'hover:-translate-y-0.5 hover:bg-muda/60 hover:shadow active:scale-[0.98]'
+                      terkunci ? '' : 'hover:-translate-y-0.5 hover:bg-lembut/60 hover:shadow active:scale-[0.98]'
                     } ${
                       benar
                         ? `border-green-800 bg-green-50 ${betul && dipilih === k ? 'anim-pop' : ''}`
@@ -280,12 +280,12 @@ export function KuisView({ kuis, jawaban, setJawaban, keBagian }: Props) {
                           ? `border-black bg-gray-100 ${getar === k ? 'anim-getar' : ''}`
                           : terkunci
                             ? 'border-gray-300 bg-white text-gray-500'
-                            : 'border-merah bg-white'
+                            : 'border-utama bg-white'
                     }`}
                   >
                     <span
                       className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-full border-2 text-base font-bold ${
-                        benar ? 'border-green-800 bg-green-800 text-white' : salah ? 'border-black bg-black text-white' : 'border-merah'
+                        benar ? 'border-green-800 bg-green-800 text-white' : salah ? 'border-black bg-black text-white' : 'border-utama'
                       }`}
                     >
                       {benar ? '✓' : salah ? '✗' : huruf[k].toUpperCase()}
@@ -304,7 +304,7 @@ export function KuisView({ kuis, jawaban, setJawaban, keBagian }: Props) {
       </div>
 
       {terkunci && (
-        <div className="anim-masuk mt-4 rounded bg-muda p-3" role="status">
+        <div className="anim-masuk mt-4 rounded bg-lembut p-3" role="status">
           <p className="font-bold">
             {betul ? '✓ Jawaban Anda benar! +10 poin' : '✗ Jawaban Anda salah'}. Jawaban: {huruf[s.kunci]}. {s.opsi[s.kunci]}
           </p>

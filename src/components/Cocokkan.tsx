@@ -3,8 +3,8 @@ import type { Mencocokkan } from '../lib/schema'
 import { cekMencocokkan, opsiMencocokkan } from '../lib/logika'
 import { Tutorial } from './Tutorial'
 
-const btn = 'min-h-11 min-w-11 rounded bg-merah px-4 text-white disabled:opacity-50'
-const btnLuar = 'min-h-11 min-w-11 rounded border-2 border-merah px-4 text-merah'
+const btn = 'min-h-11 min-w-11 rounded bg-utama px-4 text-white disabled:opacity-50'
+const btnLuar = 'min-h-11 min-w-11 rounded border-2 border-utama px-4 text-utama'
 
 export function Cocokkan({ langkah }: { langkah: Mencocokkan }) {
   const opsi = useMemo(() => langkah.kolom.map((_, k) => opsiMencocokkan(langkah, k)), [langkah])
@@ -23,7 +23,7 @@ export function Cocokkan({ langkah }: { langkah: Mencocokkan }) {
       {langkah.petunjuk && <p className="mb-3">{langkah.petunjuk}</p>}
       <div className="space-y-4">
         {langkah.baris.map((b) => (
-          <fieldset key={b.nama} className="rounded border-2 border-muda p-3">
+          <fieldset key={b.nama} className="rounded border-2 border-lembut bg-white p-3">
             <legend className="px-2 text-lg font-bold">{b.nama}</legend>
             <div className="grid gap-3 md:grid-cols-2">
               {langkah.kolom.map((kol, k) => {
@@ -32,7 +32,7 @@ export function Cocokkan({ langkah }: { langkah: Mencocokkan }) {
                   <label key={id} className="block">
                     <span className="mb-1 block font-bold">{kol}</span>
                     <select
-                      className="min-h-11 w-full rounded border-2 border-merah bg-white px-2"
+                      className="min-h-11 w-full rounded border-2 border-utama bg-white px-2"
                       value={isi[id] ?? ''}
                       disabled={!!hasil}
                       onChange={(e) => setIsi({ ...isi, [id]: e.target.value })}

@@ -37,7 +37,7 @@ export function Zoom({ src, alt, className = '', children }: { src: string; alt:
             <button
               ref={tutup}
               type="button"
-              className="absolute right-4 top-4 min-h-11 min-w-11 rounded bg-merah px-4 text-white"
+              className="absolute right-4 top-4 min-h-11 min-w-11 rounded bg-utama px-4 text-white"
               onClick={() => setBuka(false)}
             >
               Tutup ✕

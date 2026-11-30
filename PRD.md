@@ -149,4 +149,5 @@ Baca PRD.md dan seluruh 60 halaman materi/sumber.pdf, termasuk tampilannya. Sebe
 - Gambar latihan dipakai apa adanya dulu; hal. 23, 24, 27, 28, 34, 35 dicatat butuh berkas asli.
 - Kunci soal 2: **diganti ke b** (disetujui pemilik 29 Nov 2026), sesuai pembahasan halaman 41. Teks pembahasan tidak diubah.
 - Berkas tambahan: `materi/sumber.pptx` (isi dan resolusi gambar identik dengan PDF).
+- Tema warna diubah oleh pemilik (30 Nov 2026) mengikuti Style Guide biru: Blue #1153ED, Dark Blue #03369D, Light Blue #DFE9FF, Light #F2F4F7, Gray Light #DBE1E8, Gray #767A8C, Gray Dark #4B5666, Dark #131415. Menggantikan merah tua #8D1C1C dan merah muda #FFD3CC. Font tidak berubah.
 - Hosting diubah oleh pemilik: **Vercel** (bukan Cloudflare). Penghitung akses memakai Vercel Functions dan Upstash Redis, menggantikan Workers dan D1. Ini menggantikan bagian "Penghitung akses" dan "Teknis" di atas yang menyebut Cloudflare, D1, tabel SQL, dan upsert; penambahan kini memakai `HINCRBY` (atomik) pada hash `kunjungan:harian`.

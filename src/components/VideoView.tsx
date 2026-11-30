@@ -18,7 +18,7 @@ export function VideoView({ langkah }: { langkah: Video }) {
         ) : (
           <button type="button" onClick={() => setMain(true)} className="absolute inset-0 flex items-center justify-center" aria-label="Putar video">
             {langkah.poster && <img src={langkah.poster} alt="" className="absolute inset-0 h-full w-full object-cover" />}
-            <span className="relative flex h-16 w-24 items-center justify-center rounded-xl bg-merah text-4xl text-white">▶</span>
+            <span className="relative flex h-16 w-24 items-center justify-center rounded-xl bg-utama text-4xl text-white">▶</span>
           </button>
         )}
       </div>
